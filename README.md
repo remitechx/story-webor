@@ -1,2 +1,2 @@
 # story-webor
-Story of Webor is an website template in CSS &amp; HTML (With back end javascript)
+Story of Webor is an website template in CSS &amp; HTML (With back end javascript), Feel free to reach out about getting a custom website built using this template either by email me at ablumia@tuta.io or via GitHub Messaging.
